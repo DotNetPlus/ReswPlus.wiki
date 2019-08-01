@@ -1,4 +1,10 @@
-ReswPlus can generate strongly typed methods to format your strings. Simply add the tag `#Format[...]` in the comment column of your resw file and ReswPlus will automatically generate a method with strongly typed parameters.
+ReswPlus can generate strongly typed methods to format your strings. 
+
+# How To
+
+Simply add the tag `#Format[...]` in the comment column of your resw file and ReswPlus will automatically generate a method with strongly typed parameters.
+
+# Types supported
 
 The identifier of the types supported are inspired by MIDL 3.0:
 
@@ -21,7 +27,7 @@ Example:
 |----------------------|-------------------------------------------------|------------------------------------------------------------|
 | ForecastAnnouncement | The temperature in {2} is {0}°F ({1}°C)         | **#Format[Int32, Int32, String]**         |
 
-## Named parameters
+# Named parameters
 
 You can also indicate the name of parameters in addition to the type.
 
@@ -47,7 +53,7 @@ public static string ForecastAnnouncement(int tempFahrenheit, int tempCelsius, s
 #endregion
 ```
 
-## Reserved characters
+# Reserved characters
 
 To use <kbd>"</kbd> in your literal strings, you need to escape it and write `\"` instead.
 
