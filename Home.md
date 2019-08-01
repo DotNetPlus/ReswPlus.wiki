@@ -14,6 +14,7 @@ _ReswPlus can add support of pluralization and plural forms to your localization
 
   - [How to](./Features:-Pluralization-support)
   - [Support Empty States](./Features:-Pluralization---Empty-states)
+  - [Languages supported](./Languages-supported-for-pluralization)
 ### String Formatting
 _To simplify your ViewModels and Views, ReswPlus can directly manage the formatting of your localization and generate strongly typed methods to format your strings._
 
