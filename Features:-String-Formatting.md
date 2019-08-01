@@ -47,7 +47,7 @@ public static string ForecastAnnouncement(int tempFahrenheit, int tempCelsius, s
 #endregion
 ```
 
-## How to escape double-quotes?
+## Reserved characters
 
 To use <kbd>"</kbd> in your literal strings, you need to escape it and write `\"` instead.
 
