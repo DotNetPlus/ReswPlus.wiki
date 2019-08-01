@@ -1,10 +1,10 @@
 <img src="https://user-images.githubusercontent.com/1226538/56482508-6fbd2d00-6479-11e9-8fc0-b20d5f3171ad.png" height="80" />
 
-## Installation Guide
+# Installation Guide
 - [How to install ReswPlus](./How-to-install-ReswPlus)
 - [How to use ReswPlus in your project](./Use-ReswPlus-in-my-project)
 
-## Features
+# Features
 ### Strongly Typed class generator
 _ReswPlus can generate a class exposing all strings from your .resw files as strongly typed static properties, providing a compile-time-safe way to access those strings XAML-side or code-side._
 
