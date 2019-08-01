@@ -1,6 +1,6 @@
 ReswPlus can generate strongly typed methods to format your strings. 
 
-$# How To
+## How To
 
 Simply add the tag `#Format[...]` in the comment column of your resw file and ReswPlus will automatically generate a method with strongly typed parameters.
 
