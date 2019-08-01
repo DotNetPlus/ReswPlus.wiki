@@ -1,4 +1,4 @@
-It's sometimes necessary to include many variants of the same string in your application to support the different personal pronouns:   (for example: `Send her/his/them/zir a gift`). To support this type of scenario, generally, you must write code in your viewmodel to select the correct text corresponding to the pronoun you want to use. ReswPlus can simplify this task and fully manage the support of string variants for you, a single resource identifier would return different strings depend of your needs. 
+It is sometimes necessary to include several variants of the same character string in your application to support different personal pronouns: (for example: Send him/her a gift). To support this type of scenario, you usually must write code in your ViewModel or use IValueConverter to select the correct text you want to use. ReswPlus can simplify this task and fully manage the support of string variants for you, a unique resource identifier would return different strings according to your needs.
 
 Variants can not only be used to represent genders/personal pronouns but also for groups, categories...
 
