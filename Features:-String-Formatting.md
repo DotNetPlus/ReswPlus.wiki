@@ -27,7 +27,7 @@ The identifier of the types supported are inspired by MIDL 3.0:
 |----------------------|-------------------------------------------------|------------------------------------------------------------|
 | ForecastAnnouncement | The temperature in {2} is {0}°F ({1}°C)         | **#Format[Int32, Int32, String]**         |
 
-# Named parameters
+## Named parameters
 
 You can also indicate the name of parameters in addition to the type.
 
