@@ -51,6 +51,8 @@ public static string ForecastAnnouncement(int tempFahrenheit, int tempCelsius, s
 
 To use <kbd>"</kbd> in your literal strings, you need to escape it and write `\"` instead.
 
-*Example*: `#Format["Welcome to my \"Home\"!"]`
+__Example__: `#Format["Welcome to my \"Home\"!"]`
 
 All other special characters used by ReswPlus (<kbd>#</kbd>, <kbd>[</kbd>, <kbd>]</kbd>, <kbd>,</kbd>) don't need to be escaped.
+
+__Example__: `#Format["Hello [You]", "Welcome, come in!", "#hashtag"]`
