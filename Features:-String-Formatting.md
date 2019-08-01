@@ -21,7 +21,7 @@ Example:
 |----------------------|-------------------------------------------------|------------------------------------------------------------|
 | ForecastAnnouncement | The temperature in {2} is {0}°F ({1}°C)         | **#Format[Int32, Int32, String]**         |
 
-# Named parameters
+## Named parameters
 
 You can also indicate the name of parameters in addition to the type.
 
@@ -46,3 +46,11 @@ public static string ForecastAnnouncement(int tempFahrenheit, int tempCelsius, s
 }
 #endregion
 ```
+
+## How to escape double-quotes?
+
+To use <kbd>"</kbd> in your literal strings, you need to escape it and write `\"` instead.
+
+*Example*: `#Format["Welcome to my \"Home\"!"]`
+
+All other special characters used by ReswPlus (<kbd>#</kbd>, <kbd>[</kbd>, <kbd>]</kbd>, <kbd>,</kbd>) don't need to be escaped.
