@@ -19,6 +19,7 @@ _ReswPlus can add support of pluralization and plural forms to your localization
 _To simplify your ViewModels and Views, ReswPlus can directly manage the formatting of your localization and generate strongly typed methods to format your strings._
 
   - [How to use String Formatting](./Features:-String-Formatting)
+  - [Named parameters](./Features:-Named-parameters-for-String-Formatting)
   - [Use String References](./Features:-String-References-in-String-Formatting)
   - [Use Literal Strings](./Features:-Literal-Strings-in-String-Formatting)
   - [Use Macros](./Features:-Macros-in-String-Formatting)
