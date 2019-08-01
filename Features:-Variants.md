@@ -2,9 +2,9 @@ It's sometimes necessary to include many variants of the same string in your app
 
 Variants can not only be used to represent genders/personal pronouns but also for groups, categories...
 
-Some examples:
+# Examples
 
-### Support genders/personal pronouns 
+## Support genders/personal pronouns 
 
 **Resw:**
 
@@ -27,7 +27,7 @@ class Person
 Resources.SendAMessage(Person.PronounId);
 ```
 
-### Personalize your strings based on the context
+## Personalize your strings based on the context
 
 Display a welcome message depending of the current time:
 
