@@ -1,8 +1,8 @@
 <img src="https://user-images.githubusercontent.com/1226538/56482508-6fbd2d00-6479-11e9-8fc0-b20d5f3171ad.png" height="80" />
 
-# 📦 Installation Guide
-⚙️ [How to install ReswPlus](./How-to-install-ReswPlus)<br>
-⚙️ [How to use ReswPlus in your project](./Use-ReswPlus-in-my-project)
+# 📦 Guide
+⚙️ [How to install ReswPlus](./How-to-install-ReswPlus) - Learn how to install ReswPlus for Visual Studio 2017 and 2019<br>
+⚙️ [Use ReswPlus in your project](./Use-ReswPlus-in-my-project) - Learn how to use ReswPlus in your C#, VB.Net, C++/CX or C++/WinRT projects
 
 # 🔧 Features
 ### Strongly Typed class generator
