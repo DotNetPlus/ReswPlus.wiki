@@ -25,7 +25,7 @@ _To simplify your ViewModels and Views, ReswPlus can directly manage the formatt
 ### Variants
 _ReswPlus can support many variants/versions of the same string and allow you to display the one you want based on criteria (variants to support genders, different messages depend on some criteria...)_
 
-🗨 [How to use variants](./Features:-Variants)
+🗨 [How to use Variants](./Features:-Variants)
 
 ### .Net String formatting for C++ projects
 _String formatting in C++ is quite different and more complicated than in C#/VB.Net. ReswPlus provides a way to use the same string templates as you use in .Net (via `String.Format`) but in your C++ project, making your resource files shareable with .Net libraries and simplifying your code._
