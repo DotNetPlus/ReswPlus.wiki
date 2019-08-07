@@ -1,6 +1,6 @@
 ## Differences between C++ and .Net String formatting
 
-String formatting in C++ is a quite different than in C#/VB.Net.
+String formatting in C++ is quite different than in C#/VB.Net.
 
 C#/VB.Net: `Hello {0}, you got {1} messages!`
 
