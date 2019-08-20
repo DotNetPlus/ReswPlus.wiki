@@ -4,7 +4,7 @@ Contrary to `ResourceLoader.GetString("IdString"),` the compiler will verify how
 
 This feature will allow you to localize your applications using bindings (including native bindings) and code-behind (similar to .resx files in WPF/Silverlight applications) and will allow you to use converter, functions, etc...
 
-The recommended way to access localization strings in your XAML is using native bindings. An alternative is normal binding, but it doesn't provide verification at compilation time. To fix this issue, ReswPlus also generates a custom MarkupExtension (verified at compilation time), also supporting Converters.
+The recommended way to access localization strings in your XAML is using native bindings. When native binding isn't possible (ResourceDictionary, control template...) ReswPlus provides an alternative way to access to resources via custom MarkupExtension (verified at compilation time).
 
 **Code generated:**
 ```csharp
