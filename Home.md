@@ -38,5 +38,6 @@ _String formatting in C++ is quite different and more complicated than in C#/VB.
 🗨 [Use .Net String Formatting](./Features:-.Net-String-Formatting-for-Cpp)
 
 # 💻 Command-line tool
+_In addition to all the features to enrich resw files, ReswPlus also provides a command-line tools providing many features._
 
 🗨 [Features available](https://github.com/DotNetPlus/ReswPlus/wiki/ReswPlusCmd)
