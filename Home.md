@@ -36,3 +36,7 @@ _ReswPlus can support many variants/versions of the same string and allow you to
 _String formatting in C++ is quite different and more complicated than in C#/VB.Net. ReswPlus provides a way to use the same string templates as you use in .Net (via `String.Format`) but in your C++ project, making your resource files shareable with .Net libraries and simplifying your code._
 
 🗨 [Use .Net String Formatting](./Features:-.Net-String-Formatting-for-Cpp)
+
+# 💻 Command-line tool
+
+🗨 [Features available](https://github.com/DotNetPlus/ReswPlus/wiki/ReswPlusCmd)
