@@ -22,6 +22,11 @@ _To simplify your ViewModels and Views, ReswPlus can directly manage the formatt
 ⚙️ [Use Literal Strings](./Features:-Literal-Strings-in-String-Formatting)<br>
 ⚙️ [Use Macros](./Features:-Macros-in-String-Formatting)
 
+### Emphasis using HTML Formatting
+_Unlike Android localization files, resw files don't support emphasis (bold, italic, underlined...). To address this lack, ReswPlus improves resw files and add support of emphasis using HTML tags (similar to Android)._ 
+
+🗨 [How to use HTML formatting](https://github.com/reswplus/ReswPlus/wiki/Features:-HTML-Formatting)
+
 ### Variants
 _ReswPlus can support many variants/versions of the same string and allow you to display the one you want based on criteria (variants to support genders, different messages depend on some criteria...)_
 
