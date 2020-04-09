@@ -1,5 +1,5 @@
 # 📦 Guide
-⚡ [How to install ReswPlus](./How-to-install-ReswPlus) - Learn how to install ReswPlus for Visual Studio 2017 and 2019<br>
+⚡ [How to install ReswPlus](./How-to-install-ReswPlus) - Learn how to install ReswPlus for Visual Studio 2019<br>
 ⚡ [Use ReswPlus in your project](./Use-ReswPlus-in-my-project) - Learn how to use ReswPlus in your projects
 
 # 🔧 Features
