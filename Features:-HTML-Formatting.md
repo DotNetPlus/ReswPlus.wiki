@@ -45,8 +45,8 @@ You can also combine all the other ReswPlus features with HTML tags, like string
 
 | Key               | Value            | Comment           |
 |-------------------|------------------|-------------------|
-| HelloUsername | Hello <b>{0}</b>, have a good {1}?  |  #Format[String username, WEEKDAY] |
-| SendDocumentToUser | Send <i>{0}</i> to <b>{1}</b>.  |  #Format[String filename, String username] |
+| HelloUsername | Hello &lt;b&gt;{0}&lt;/b&gt;, have a good {1}?  |  #Format[String username, WEEKDAY] |
+| SendDocumentToUser | Send &lt;i&gt;{0}&lt;/i&gt; to &lt;b&gt;{1}&lt;/b&gt;.  |  #Format[String filename, String username] |
 
 **Usage:**
 
