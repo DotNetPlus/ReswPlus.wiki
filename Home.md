@@ -28,7 +28,7 @@ _Unlike Android localization files, resw files don't support emphasis (bold, ita
 🗨 [How to use HTML formatting](https://github.com/reswplus/ReswPlus/wiki/Features:-HTML-Formatting)
 
 ### Variants
-_ReswPlus can support many variants/versions of the same string and allow you to display the one you want based on criteria (variants to support genders, different messages depend on some criteria...)_
+_ReswPlus can support many variants/versions of the same string and allow you to display the one you want based on criteria (personal pronouns or gender, different messages depend on some criteria...)_
 
 🗨 [How to use Variants](./Features:-Variants)
 
