@@ -25,8 +25,8 @@ ReswPlus tries to solve this problem, allowing you to use HTML tags to format yo
 
 | Key               | Value            | Comment           |
 |-------------------|------------------|-------------------|
-| PleaseInstallNetFramework | Please <b>Install <i>.Net Framework 4.6</i></b> first.  |   |
-| UseDesktopBridge| Use <strike>Centennial</strike> Desktop Bridge to convert your app  |   |
+| PleaseInstallNetFramework | Please &lt;b&gt;Install &lt;i&gt;.Net Framework 4.6&lt;/i&gt;&lt;/b&gt; first.  |   |
+| UseDesktopBridge| Use &lt;strike&gt;Centennial&lt;/strike&gt; Desktop Bridge to convert your app  |   |
 
 **Usage:**
 
