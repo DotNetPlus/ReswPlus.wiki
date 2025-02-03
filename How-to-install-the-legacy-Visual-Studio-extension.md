@@ -1,8 +1,8 @@
 ReswPlus currently supports all versions of Visual Studio 2019.
 
-# Install using Visual Studio 2019
+# Install using Visual Studio
 
-In Visual Studio 2019, select `Extension` > `Manage Extensions`, then select `Online` on the left, search `ReswPlus` and click on Install.
+In Visual Studio, select `Extension` > `Manage Extensions`, then select `Online` on the left, search `ReswPlus` and click on Install.
 
 ![image](https://user-images.githubusercontent.com/1226538/62198617-ccf93200-b336-11e9-9c37-033a3cb70d73.png)
 
